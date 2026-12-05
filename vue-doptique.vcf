@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Vue d'Optique;;;;
+FN:Vue d'Optique
+ORG:Vue d'Optique
+TITLE:Opticienne - Optometriste
+TEL;TYPE=CELL,VOICE,WHATSAPP:+212664996505
+TEL;TYPE=WORK,VOICE:+212530550737
+URL:https://www.vuedoptique.ma
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/vue__doptique/
+ADR;TYPE=WORK:;40 Av My Abdellah Ang Istiqlal Mag N7;;Kenitra;;;Maroc
+NOTE:Votre opticien fidele | Instagram: @vue__doptique | Facebook: vue d'optique | Web: www.vuedoptique.ma
+END:VCARD

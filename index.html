@@ -271,14 +271,6 @@
         <i class="fas fa-chevron-right arrow"></i>
       </a>
 
-      <a href="https://www.vuedoptique.ma" target="_blank" rel="noopener noreferrer" class="link-card">
-        <div class="link-content">
-          <i class="fas fa-globe icon"></i>
-          <span>Site Web Officiel</span>
-        </div>
-        <span class="badge-pill">Web</span>
-      </a>
-
       <a href="https://maps.app.goo.gl/z6eSpojjqZ7cmrBR6" target="_blank" rel="noopener noreferrer" class="link-card">
         <div class="link-content">
           <i class="fas fa-location-dot icon"></i>
@@ -314,7 +306,7 @@
           if (!imgEl || !imgEl.complete || !imgEl.naturalWidth) {
             return resolve("");
           }
-          const size = 300;
+          const size = 150;
           const canvas = document.createElement("canvas");
           canvas.width = size;
           canvas.height = size;
@@ -329,7 +321,7 @@
           const y = (size - h) / 2;
           ctx.drawImage(imgEl, x, y, w, h);
 
-          const dataUrl = canvas.toDataURL("image/jpeg", 0.85);
+          const dataUrl = canvas.toDataURL("image/jpeg", 0.6);
           const base64 = dataUrl.split(",")[1] || "";
           resolve(base64);
         } catch (_) {
@@ -347,16 +339,15 @@
       const lines = [
         "BEGIN:VCARD",
         "VERSION:3.0",
-        "N:Vue d'Optique;;;;",
+        "N:Optique;Vue d';;;",
         "FN:Vue d'Optique",
         "ORG:Vue d'Optique",
         "TITLE:Opticienne - Optometriste",
-        "TEL;TYPE=CELL,VOICE,WHATSAPP:+212664996505",
+        "TEL;TYPE=CELL,VOICE:+212664996505",
         "TEL;TYPE=WORK,VOICE:+212530550737",
         "URL:https://www.vuedoptique.ma",
-        "X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/vue__doptique/",
-        "ADR;TYPE=WORK:;40 Av My Abdellah Ang Istiqlal Mag N7;;Kenitra;;;Maroc",
-        "NOTE:Votre opticien fidele | Instagram: @vue__doptique | Facebook: vue d'optique | Web: www.vuedoptique.ma | Maps: https://maps.app.goo.gl/z6eSpojjqZ7cmrBR6"
+        "ADR;TYPE=WORK:;;40 Av My Abdellah Ang Istiqlal Mag N7;Kenitra;;;Maroc",
+        "NOTE:Votre opticien fidele | WhatsApp: +212664996505 | Instagram: @vue__doptique | Facebook: vue d'optique | Maps: https://maps.app.goo.gl/z6eSpojjqZ7cmrBR6"
       ];
 
       if (photoBase64) {
